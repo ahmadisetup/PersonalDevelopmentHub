@@ -1,7 +1,11 @@
 $ErrorActionPreference = "Stop"
 
 if (-not (Get-Command dotnet -ErrorAction SilentlyContinue)) {
-    Write-Host ".NET 8 SDK is required. Install it from https://dotnet.microsoft.com/download/dotnet/8.0" -ForegroundColor Red
+    Write-Host ".NET 10 SDK is required. Install it from https://dotnet.microsoft.com/download/dotnet/10.0" -ForegroundColor Red
+    exit 1
+}
+if (-not (dotnet --list-sdks | Where-Object { $_ -match '^10\.' })) {
+    Write-Host ".NET 10 SDK is required. Install it from https://dotnet.microsoft.com/download/dotnet/10.0" -ForegroundColor Red
     exit 1
 }
 
