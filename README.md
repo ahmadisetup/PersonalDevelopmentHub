@@ -1,6 +1,6 @@
 # Personal Development Hub — MVP
 
-> **Status: Experimental / Alpha. Not production-ready.**
+> **Experimental / Alpha.** The .NET 10 hardening work is on a separate branch. See the [roadmap and handoff](ROADMAP.md) for the tested commit, CI result and next task.
 
 ASP.NET Core 8 starter for a self-hosted, time-limited AI-to-GitHub gateway.
 
@@ -55,12 +55,9 @@ Alternatively, use `./run-linux.sh` or `./run-windows.ps1`.
 - Use a GitHub token with least privilege.
 - Never commit secrets, databases, or Data Protection keys.
 
-## Known work before production
-1. Add OAuth 2.1 Authorization Code + PKCE if required by the ChatGPT connector flow.
-2. Add rate limiting, CSRF protection, lockout, stronger admin MFA, and structured audit retention.
-3. Add write operations only through a review/approval workflow.
-4. Add database migrations and automated integration/security tests.
-5. Verify the MCP protocol/auth handshake against the exact ChatGPT account and workspace.
+## Development roadmap
+
+Track completed work, open security items and deferred features in [ROADMAP.md](ROADMAP.md).
 
 ## Repository layout
 - `src/PersonalDevHub` — ASP.NET Core application
